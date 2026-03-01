@@ -1,0 +1,60 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# IDEs
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Others
+.env
+
+# JVM crash/heap dumps
+hs_err_pid*
+replay_pid*
+heapdump.hprof
+
+# Maven plugin outputs
+dependency-reduced-pom.xml
+.flattened-pom.xml
+
+# IntelliJ build output
+out/
+
+# SonarQube
+.scannerwork/
+
+# Docker Compose local override
+docker-compose.override.yml
+
+# Environment files (broader)
+.env.local
+.env.*
+*.env
+!.env.example
+
+# Editor backup/swap files
+*~
+*.swp
+*.swo
+*.orig
+*.rej

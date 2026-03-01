@@ -1,0 +1,34 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/eventbridge
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+
+  kafka:
+    bootstrap-servers: localhost:9092
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+  task:
+    scheduling:
+      enabled: false
+
+outbox:
+  publisher:
+    fixed-delay: 200
+    batch-size: 10
+    max-attempts: 3
+    stale-seconds: 5
+
+logging:
+  level:
+    root: WARN
+    com.manav.eventbridge: INFO
